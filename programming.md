@@ -1,3 +1,5 @@
+[<- Back to Home](README.md)
+
 ## Programming (14 questions)
 
 #### 1. Write a function to calculate all possible assignment vectors of 2n users, where n users are assigned to group 0 (control), and n users are assigned to group 1 (treatment).
