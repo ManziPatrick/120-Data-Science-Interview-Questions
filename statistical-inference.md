@@ -1,5 +1,24 @@
 ## Statistical Inference (16 questions)
 
+**Table of Contents**
+
+- [1. In an A/B test, how can you check if assignment to the various buckets was truly random?](#1-in-an-ab-test-how-can-you-check-if-assignment-to-the-various-buckets-was-truly-random)
+- [2. What might be the benefits of running an A/A test, where you have two buckets who are exposed to the exact same product?](#2-what-might-be-the-benefits-of-running-an-aa-test-where-you-have-two-buckets-who-are-exposed-to-the-exact-same-product)
+- [3. What would be the hazards of letting users sneak a peek at the other bucket in an A/B test?](#3-what-would-be-the-hazards-of-letting-users-sneak-a-peek-at-the-other-bucket-in-an-ab-test)
+- [4. What would be some issues if blogs decide to cover one of your experimental groups?](#4-what-would-be-some-issues-if-blogs-decide-to-cover-one-of-your-experimental-groups)
+- [5. How would you conduct an A/B test on an opt-in feature?](#5-how-would-you-conduct-an-ab-test-on-an-opt-in-feature)
+- [6. How would you run an A/B test for many variants, say 20 or more?](#6-how-would-you-run-an-ab-test-for-many-variants-say-20-or-more)
+- [7. How would you run an A/B test if the observations are extremely right-skewed?](#7-how-would-you-run-an-ab-test-if-the-observations-are-extremely-right-skewed)
+- [8. I have two different experiments that both change the sign-up button to my website. I want to test them at the same time. What kinds of things should I keep in mind?](#8-i-have-two-different-experiments-that-both-change-the-sign-up-button-to-my-website-i-want-to-test-them-at-the-same-time-what-kinds-of-things-should-i-keep-in-mind)
+- [9. What is a p-value? What is the difference between type-1 and type-2 error?](#9-what-is-a-p-value-what-is-the-difference-between-type-1-and-type-2-error)
+- [10. You are AirBnB and you want to test the hypothesis that a greater number of photographs increases the chances that a buyer selects the listing. How would you test this hypothesis?](#10-you-are-airbnb-and-you-want-to-test-the-hypothesis-that-a-greater-number-of-photographs-increases-the-chances-that-a-buyer-selects-the-listing-how-would-you-test-this-hypothesis)
+- [11. How would you design an experiment to determine the impact of latency on user engagement?](#11-how-would-you-design-an-experiment-to-determine-the-impact-of-latency-on-user-engagement)
+- [12. What is maximum likelihood estimation? Could there be any case where it doesn’t exist?](#12-what-is-maximum-likelihood-estimation-could-there-be-any-case-where-it-doesnt-exist)
+- [13. What’s the difference between a MAP, MOM, MLE estima- tor? In which cases would you want to use each?](#13-whats-the-difference-between-a-map-mom-mle-estima--tor-in-which-cases-would-you-want-to-use-each)
+- [14. What is a confidence interval and how do you interpret it?](#14-what-is-a-confidence-interval-and-how-do-you-interpret-it)
+- [15. What is unbiasedness as a property of an estimator? Is this always a desirable property when performing inference? What about in data analysis or predictive modeling?](#15-what-is-unbiasedness-as-a-property-of-an-estimator-is-this-always-a-desirable-property-when-performing-inference-what-about-in-data-analysis-or-predictive-modeling)
+- [16. What is Selection Bias?](#16-what-is-selection-bias)
+
 #### 1. In an A/B test, how can you check if assignment to the various buckets was truly random?
   - Plot the distributions of multiple features for both A and B and make sure that they have the same shape. More rigorously, we can conduct a permutation test to see if the distributions are the same.
   - MANOVA to compare different means
