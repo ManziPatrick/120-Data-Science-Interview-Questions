@@ -1,3 +1,5 @@
+[&#8592; Home](README.md)
+
 ## Statistical Inference (16 questions)
 
 #### 1. In an A/B test, how can you check if assignment to the various buckets was truly random?
