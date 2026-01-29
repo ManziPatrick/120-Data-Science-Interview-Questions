@@ -48,3 +48,5 @@ EMPLOYEE_DEPT containing: Emp_ID (Foreign key) and Dept_ID (Foreign key)
 DEPTS containing: Dept_ID (Primary key) and Dept_Name
 
   - select Dept_Name, count(1) from DEPTS a right join EMPLOYEE_DEPT b on a.Dept_id = b.Dept_id group by Dept_Name
+
+[Back to Home](README.md)
