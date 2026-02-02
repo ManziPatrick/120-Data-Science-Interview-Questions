@@ -1,3 +1,5 @@
+[← Back to Index](README.md)
+
 ## Product Metrics (15 questions)
 
 #### 1. What would be good metrics of success for an advertising-driven consumer product? (Buzzfeed, YouTube, Google Search, etc.) A service-driven consumer product? (Uber, Flickr, Venmo, etc.)
@@ -48,3 +50,6 @@
 #### 14. What kind of services would  nd churn (metric that tracks how many customers leave the service) helpful? How would you calculate churn?
   * subscription based services
 #### 15. Let’s say that you’re are scheduling content for a content provider on television. How would you determine the best times to schedule content?
+
+
+[↑ Back to Top](#) | [← Back to Index](README.md)

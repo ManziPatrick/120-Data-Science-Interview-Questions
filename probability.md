@@ -1,4 +1,6 @@
-## Probability (19 questions)
+[← Back to Index](README.md)
+
+## Probability (20 questions)
 
 
 #### 1. Bobo the amoeba has a 25%, 25%, and 50% chance of producing 0, 1, or 2 offspring, respectively. Each of Bobo’s descendants also have the same probabilities. What is the probability that Bobo’s lineage dies out?
@@ -68,3 +70,6 @@ The result is between 0 (000) and 7 (111), evenly spread (3 independent throw). 
 #### 20. What is a P-Value ?
   * The probability to obtain a similar or more extreme result than observed when the null hypothesis is assumed.
   * ⇒ If the p-value is small, the null hypothesis is unlikely
+
+
+[↑ Back to Top](#) | [← Back to Index](README.md)
