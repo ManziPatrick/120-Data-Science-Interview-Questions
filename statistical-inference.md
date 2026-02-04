@@ -1,3 +1,5 @@
+[← Back to Index](README.md)
+
 ## Statistical Inference (16 questions)
 
 #### 1. In an A/B test, how can you check if assignment to the various buckets was truly random?
@@ -51,3 +53,5 @@
   - Time Interval bias: A trial may be terminated early at an extreme value (often for ethical reasons), but the extreme value is likely to be reached by the variable with the largest variance, even if all variables have a similar mean.
   - Data: When specific subsets of data are chosen to support a conclusion or rejection of bad data on arbitrary grounds, instead of according to previously stated or generally agreed criteria.
   - Attrition: Attrition bias is a kind of selection bias caused by attrition (loss of participants) discounting trial subjects/tests that did not run to completion.
+
+[↑ Back to Top](#)
